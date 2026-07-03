@@ -42,20 +42,6 @@ Bridging software and machine learning — from backend APIs to MLOps pipelines 
 
 ---
 
-## 📈 Stats
-
-<table>
-  <tr>
-    <td width="50%" align="center" valign="middle" style="vertical-align: middle; text-align: center;">
-      <img src="https://github-readme-stats.vercel.app/api?username=YeamimHossainSajid&show_icons=true&locale=en&theme=react" alt="GitHub Stats" height="180" />
-      <br/>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs?username=YeamimHossainSajid&show_icons=true&locale=en&layout=compact&theme=react" alt="Top Languages" height="180" />
-    </td>
-    <td width="50%" align="center" valign="middle" style="vertical-align: middle; text-align: center;">
-      <img src="https://i.pinimg.com/originals/df/d4/57/dfd457dedf4952edb906f4cd4d8f3098.gif" width="400" alt="Coding boy animation" />
-    </td>
-  </tr>
-</table>
 
 
 
