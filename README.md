@@ -1,12 +1,12 @@
 
-<h1 align="center">Hi, I'm <b>Yeamim Hossain Sajid</b> </h1>
+<!-- <h1 align="center">Hi, I'm <b>Yeamim Hossain Sajid</b> </h1>  -->
 
-<h3 align="center">
+<!-- <h3 align="center">
   Building High-Impact Java & Spring Boot Solutions | Exploring MLOps & Cutting-Edge Frontends
-</h3>
+</h3> -->
 
----
-
+<!---
+<!-- 
 
 ## 👨‍💻 About Me
 Bridging software and machine learning — from backend APIs to MLOps pipelines 🌉
@@ -46,6 +46,7 @@ Bridging software and machine learning — from backend APIs to MLOps pipelines 
 
 
 ---
-
+*/
+-->
 
 
