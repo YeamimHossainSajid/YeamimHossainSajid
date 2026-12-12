@@ -4,7 +4,24 @@
  <h3 align="center">
   Architecting Scalable Java & Spring Boot Microservices | Cloud Infrastructure • System Design • MLOps
 </h3> 
-
+<br> 
+<p align="center">
+<a href="https://www.linkedin.com/in/yeamimhossainsajid/">
+  <img src="https://img.shields.io/badge/LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>&nbsp;&nbsp;
+<a href="https://www.youtube.com/@yeamimhossainsajid">
+  <img src="https://img.shields.io/badge/YouTube-%23FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+</a>&nbsp;&nbsp;
+<a href="https://medium.com/@yeamimhossainsajid">
+  <img src="https://img.shields.io/badge/Medium-%2312100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
+</a>&nbsp;&nbsp;
+<a href="https://leetcode.com/u/yeamim_hossain_sajid/">
+  <img src="https://img.shields.io/badge/LeetCode-%23FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+</a>&nbsp;&nbsp;
+<a href="https://www.pinterest.com/yeamimhossainsajid/">
+  <img src="https://img.shields.io/badge/Pinterest-%23BD081C?style=for-the-badge&logo=pinterest&logoColor=white" alt="Pinterest" />
+</a>
+</p>
 <!-- 
 
 
